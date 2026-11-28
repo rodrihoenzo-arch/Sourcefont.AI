@@ -7,8 +7,8 @@
   "description": "Extraído via Modo Instantâneo Anti-Bloqueio (Quadros Oficiais + OCR + Visão + Transcrição).",
   "duration_sec": 120.0,
   "duration_human": "02:00",
-  "created_at": 1795872896.43,
-  "processing_time_sec": 28.65,
+  "created_at": 1795872912.03,
+  "processing_time_sec": 35.21,
   "vision_source": "OCR Local (Tesseract) + Análise Visual Nativa",
   "video_specs": {
     "width": 1280,
