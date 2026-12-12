@@ -1,5 +1,22 @@
 [
   {
+    "pack_id": "b96f0a76e5",
+    "title": "Emerging Ecosystems | Winner of the ALIFE 2024 Virtual Creatures Competition",
+    "platform": "youtube",
+    "uploader": "alien-project",
+    "duration_sec": 120.0,
+    "duration_human": "02:00",
+    "source_url": "https://www.youtube.com/watch?v=qwbMGPkoJmg",
+    "created_at": 1797090842.27,
+    "scenes_count": 4,
+    "transcript_source": "Sem fala detectada / Apenas áudio instrumental ou ambiente",
+    "thumbnail_url": "/packs/b96f0a76e5/scenes/scene_01.jpg",
+    "storyboard_url": "/packs/b96f0a76e5/storyboard.jpg",
+    "audio_url": null,
+    "video_url": null,
+    "permanent": true
+  },
+  {
     "pack_id": "6e45b40d6a",
     "title": "Simulating Particle Life",
     "platform": "youtube",
