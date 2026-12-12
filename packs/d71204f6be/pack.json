@@ -1,0 +1,145 @@
+{
+  "pack_id": "d71204f6be",
+  "title": "Simulating an Evolving Microcosmos | The Path to Multicellularity",
+  "source_url": "https://www.youtube.com/watch?v=fEDqdvKO5Y0",
+  "platform": "youtube",
+  "uploader": "Dylan Cope",
+  "description": "Extraído via Modo Instantâneo Anti-Bloqueio (Quadros Oficiais + OCR + Visão + Transcrição).",
+  "duration_sec": 120.0,
+  "duration_human": "02:00",
+  "created_at": 1797090760.17,
+  "processing_time_sec": 27.28,
+  "vision_source": "OCR Local (Tesseract) + Análise Visual Nativa",
+  "video_specs": {
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "video_codec": "yt-frames",
+    "audio_codec": "transcript"
+  },
+  "cover_image": "/packs/d71204f6be/scenes/scene_01.jpg",
+  "storyboard_url": "/packs/d71204f6be/storyboard.jpg",
+  "spectrogram_url": null,
+  "audio_url": null,
+  "reader_url": "/r/d71204f6be",
+  "audio_telemetry": {
+    "available": false,
+    "profile_summary": "Modo Anti-Bloqueio Nuvem: Fala completa preservada via legenda oficial"
+  },
+  "transcript": {
+    "source": "Sem fala detectada / Apenas áudio instrumental ou ambiente",
+    "language": "—",
+    "segments": [],
+    "full_text": ""
+  },
+  "scenes": [
+    {
+      "index": 1,
+      "start_sec": 0.0,
+      "end_sec": 30.0,
+      "time_range": "00:00 – 00:30",
+      "filename": "scene_01.jpg",
+      "image_url": "/packs/d71204f6be/scenes/scene_01.jpg",
+      "visual": {
+        "width": 1280,
+        "height": 720,
+        "brightness_pct": 22.1,
+        "sharpness_score": 54,
+        "dominant_colors": [
+          "#495d57",
+          "#2e3336",
+          "#262333"
+        ]
+      },
+      "audio": {
+        "rms_db": "—",
+        "energy_label": "Extraído via Modo Rápido Nuvem"
+      },
+      "spoken_text": "",
+      "motion_summary": "Cena inicial (referência 0%)",
+      "ocr_text": "",
+      "visual_description": "Quadro horizontal (widescreen) com iluminação equilibrada, foco moderado e predominância de tons cinza neutro."
+    },
+    {
+      "index": 2,
+      "start_sec": 30.0,
+      "end_sec": 60.0,
+      "time_range": "00:30 – 01:00",
+      "filename": "scene_02.jpg",
+      "image_url": "/packs/d71204f6be/scenes/scene_02.jpg",
+      "visual": {
+        "width": 480,
+        "height": 360,
+        "brightness_pct": 18.1,
+        "sharpness_score": 46,
+        "dominant_colors": [
+          "#5d7976",
+          "#1c465d",
+          "#030404"
+        ]
+      },
+      "audio": {
+        "rms_db": "—",
+        "energy_label": "Extraído via Modo Rápido Nuvem"
+      },
+      "spoken_text": "",
+      "motion_summary": "Variação visual de 17.2% • Deslocamento aparente: direita → esquerda / baixo → cima",
+      "ocr_text": "",
+      "visual_description": "Quadro horizontal (widescreen) com iluminação equilibrada, foco moderado e predominância de tons verde e azul."
+    },
+    {
+      "index": 3,
+      "start_sec": 60.0,
+      "end_sec": 90.0,
+      "time_range": "01:00 – 01:30",
+      "filename": "scene_03.jpg",
+      "image_url": "/packs/d71204f6be/scenes/scene_03.jpg",
+      "visual": {
+        "width": 480,
+        "height": 360,
+        "brightness_pct": 11.8,
+        "sharpness_score": 23,
+        "dominant_colors": [
+          "#3f4746",
+          "#1e2628",
+          "#0e1013"
+        ]
+      },
+      "audio": {
+        "rms_db": "—",
+        "energy_label": "Extraído via Modo Rápido Nuvem"
+      },
+      "spoken_text": "",
+      "motion_summary": "Variação visual de 12.8% • Deslocamento aparente: esquerda → direita / cima → baixo",
+      "ocr_text": "",
+      "visual_description": "Quadro horizontal (widescreen) com ambiente escuro/noturno, imagem suave/fundo desfocado ou minimalista e predominância de tons cinza neutro."
+    },
+    {
+      "index": 4,
+      "start_sec": 90.0,
+      "end_sec": 120.0,
+      "time_range": "01:30 – 02:00",
+      "filename": "scene_04.jpg",
+      "image_url": "/packs/d71204f6be/scenes/scene_04.jpg",
+      "visual": {
+        "width": 480,
+        "height": 360,
+        "brightness_pct": 12.8,
+        "sharpness_score": 26,
+        "dominant_colors": [
+          "#535958",
+          "#1e2628",
+          "#0c0e10"
+        ]
+      },
+      "audio": {
+        "rms_db": "—",
+        "energy_label": "Extraído via Modo Rápido Nuvem"
+      },
+      "spoken_text": "",
+      "motion_summary": "Variação visual de 3.8% • Deslocamento aparente: direita → esquerda",
+      "ocr_text": "",
+      "visual_description": "Quadro horizontal (widescreen) com ambiente escuro/noturno, imagem suave/fundo desfocado ou minimalista e predominância de tons cinza neutro."
+    }
+  ]
+}
