@@ -1,0 +1,145 @@
+{
+  "pack_id": "75a81d27a7",
+  "title": "EP.17 - #ALHANDRACAST - PROFESSOR LUIZINHO — A HISTÓRIA DE ALHANDRA: DAS ORIGENS AO FUTURO",
+  "source_url": "https://www.youtube.com/watch?v=HDw-KeET_mg",
+  "platform": "youtube",
+  "uploader": "TV Alhandra — História, Voz e Movimento",
+  "description": "Extraído via Modo Instantâneo Anti-Bloqueio (Quadros Oficiais + OCR + Visão + Transcrição).",
+  "duration_sec": 120.0,
+  "duration_human": "02:00",
+  "created_at": 1798321798.41,
+  "processing_time_sec": 19.5,
+  "vision_source": "OCR Local (Tesseract) + Análise Visual Nativa",
+  "video_specs": {
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "video_codec": "yt-frames",
+    "audio_codec": "transcript"
+  },
+  "cover_image": "/packs/75a81d27a7/scenes/scene_01.jpg",
+  "storyboard_url": "/packs/75a81d27a7/storyboard.jpg",
+  "spectrogram_url": null,
+  "audio_url": null,
+  "reader_url": "/r/75a81d27a7",
+  "audio_telemetry": {
+    "available": false,
+    "profile_summary": "Modo Anti-Bloqueio Nuvem: Fala completa preservada via legenda oficial"
+  },
+  "transcript": {
+    "source": "Sem fala detectada / Apenas áudio instrumental ou ambiente",
+    "language": "—",
+    "segments": [],
+    "full_text": ""
+  },
+  "scenes": [
+    {
+      "index": 1,
+      "start_sec": 0.0,
+      "end_sec": 30.0,
+      "time_range": "00:00 – 00:30",
+      "filename": "scene_01.jpg",
+      "image_url": "/packs/75a81d27a7/scenes/scene_01.jpg",
+      "visual": {
+        "width": 1280,
+        "height": 720,
+        "brightness_pct": 50.4,
+        "sharpness_score": 83,
+        "dominant_colors": [
+          "#f3d076",
+          "#9c9b82",
+          "#284f8e"
+        ]
+      },
+      "audio": {
+        "rms_db": "—",
+        "energy_label": "Extraído via Modo Rápido Nuvem"
+      },
+      "spoken_text": "",
+      "motion_summary": "Cena inicial (referência 0%)",
+      "ocr_text": "",
+      "visual_description": "Quadro horizontal (widescreen) com iluminação equilibrada, alta riqueza de detalhes/bordas nítidas e predominância de tons laranja/quente."
+    },
+    {
+      "index": 2,
+      "start_sec": 30.0,
+      "end_sec": 60.0,
+      "time_range": "00:30 – 01:00",
+      "filename": "scene_02.jpg",
+      "image_url": "/packs/75a81d27a7/scenes/scene_02.jpg",
+      "visual": {
+        "width": 480,
+        "height": 360,
+        "brightness_pct": 11.5,
+        "sharpness_score": 36,
+        "dominant_colors": [
+          "#755e5d",
+          "#0e0c0c",
+          "#000000"
+        ]
+      },
+      "audio": {
+        "rms_db": "—",
+        "energy_label": "Extraído via Modo Rápido Nuvem"
+      },
+      "spoken_text": "",
+      "motion_summary": "Corte de cena / grande transição visual (42.8%)",
+      "ocr_text": "",
+      "visual_description": "Quadro horizontal (widescreen) com ambiente escuro/noturno, foco moderado e predominância de tons laranja/quente e preto/escuro."
+    },
+    {
+      "index": 3,
+      "start_sec": 60.0,
+      "end_sec": 90.0,
+      "time_range": "01:00 – 01:30",
+      "filename": "scene_03.jpg",
+      "image_url": "/packs/75a81d27a7/scenes/scene_03.jpg",
+      "visual": {
+        "width": 480,
+        "height": 360,
+        "brightness_pct": 11.4,
+        "sharpness_score": 35,
+        "dominant_colors": [
+          "#755c5b",
+          "#100d0c",
+          "#000000"
+        ]
+      },
+      "audio": {
+        "rms_db": "—",
+        "energy_label": "Extraído via Modo Rápido Nuvem"
+      },
+      "spoken_text": "",
+      "motion_summary": "Quase estático (variação 2.7%)",
+      "ocr_text": "",
+      "visual_description": "Quadro horizontal (widescreen) com ambiente escuro/noturno, foco moderado e predominância de tons laranja/quente e preto/escuro."
+    },
+    {
+      "index": 4,
+      "start_sec": 90.0,
+      "end_sec": 120.0,
+      "time_range": "01:30 – 02:00",
+      "filename": "scene_04.jpg",
+      "image_url": "/packs/75a81d27a7/scenes/scene_04.jpg",
+      "visual": {
+        "width": 480,
+        "height": 360,
+        "brightness_pct": 11.8,
+        "sharpness_score": 34,
+        "dominant_colors": [
+          "#775f5e",
+          "#0f0d0d",
+          "#000000"
+        ]
+      },
+      "audio": {
+        "rms_db": "—",
+        "energy_label": "Extraído via Modo Rápido Nuvem"
+      },
+      "spoken_text": "",
+      "motion_summary": "Quase estático (variação 2.8%)",
+      "ocr_text": "",
+      "visual_description": "Quadro horizontal (widescreen) com ambiente escuro/noturno, foco moderado e predominância de tons laranja/quente e preto/escuro."
+    }
+  ]
+}
