@@ -1,0 +1,145 @@
+{
+  "pack_id": "006edd8365",
+  "title": "Alhandra / PB - Imagens Aéreas",
+  "source_url": "https://www.youtube.com/watch?v=-czLosGPgx4",
+  "platform": "youtube",
+  "uploader": "Takeshi Kobayashi",
+  "description": "Extraído via Modo Instantâneo Anti-Bloqueio (Quadros Oficiais + OCR + Visão + Transcrição).",
+  "duration_sec": 120.0,
+  "duration_human": "02:00",
+  "created_at": 1798322065.32,
+  "processing_time_sec": 26.59,
+  "vision_source": "OCR Local (Tesseract) + Análise Visual Nativa",
+  "video_specs": {
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "video_codec": "yt-frames",
+    "audio_codec": "transcript"
+  },
+  "cover_image": "/packs/006edd8365/scenes/scene_01.jpg",
+  "storyboard_url": "/packs/006edd8365/storyboard.jpg",
+  "spectrogram_url": null,
+  "audio_url": null,
+  "reader_url": "/r/006edd8365",
+  "audio_telemetry": {
+    "available": false,
+    "profile_summary": "Modo Anti-Bloqueio Nuvem: Fala completa preservada via legenda oficial"
+  },
+  "transcript": {
+    "source": "Sem fala detectada / Apenas áudio instrumental ou ambiente",
+    "language": "—",
+    "segments": [],
+    "full_text": ""
+  },
+  "scenes": [
+    {
+      "index": 1,
+      "start_sec": 0.0,
+      "end_sec": 30.0,
+      "time_range": "00:00 – 00:30",
+      "filename": "scene_01.jpg",
+      "image_url": "/packs/006edd8365/scenes/scene_01.jpg",
+      "visual": {
+        "width": 1280,
+        "height": 720,
+        "brightness_pct": 50.0,
+        "sharpness_score": 100,
+        "dominant_colors": [
+          "#c7cbc9",
+          "#a48a6f",
+          "#5a5048"
+        ]
+      },
+      "audio": {
+        "rms_db": "—",
+        "energy_label": "Extraído via Modo Rápido Nuvem"
+      },
+      "spoken_text": "",
+      "motion_summary": "Cena inicial (referência 0%)",
+      "ocr_text": "",
+      "visual_description": "Quadro horizontal (widescreen) com iluminação equilibrada, alta riqueza de detalhes/bordas nítidas e predominância de tons cinza neutro e laranja/quente."
+    },
+    {
+      "index": 2,
+      "start_sec": 30.0,
+      "end_sec": 60.0,
+      "time_range": "00:30 – 01:00",
+      "filename": "scene_02.jpg",
+      "image_url": "/packs/006edd8365/scenes/scene_02.jpg",
+      "visual": {
+        "width": 480,
+        "height": 360,
+        "brightness_pct": 32.4,
+        "sharpness_score": 91,
+        "dominant_colors": [
+          "#d2cea1",
+          "#595952",
+          "#151212"
+        ]
+      },
+      "audio": {
+        "rms_db": "—",
+        "energy_label": "Extraído via Modo Rápido Nuvem"
+      },
+      "spoken_text": "",
+      "motion_summary": "Corte de cena / grande transição visual (37.2%)",
+      "ocr_text": "",
+      "visual_description": "Quadro horizontal (widescreen) com iluminação equilibrada, alta riqueza de detalhes/bordas nítidas e predominância de tons laranja/quente e cinza neutro."
+    },
+    {
+      "index": 3,
+      "start_sec": 60.0,
+      "end_sec": 90.0,
+      "time_range": "01:00 – 01:30",
+      "filename": "scene_03.jpg",
+      "image_url": "/packs/006edd8365/scenes/scene_03.jpg",
+      "visual": {
+        "width": 480,
+        "height": 360,
+        "brightness_pct": 35.0,
+        "sharpness_score": 100,
+        "dominant_colors": [
+          "#b0a9a0",
+          "#79716a",
+          "#252321"
+        ]
+      },
+      "audio": {
+        "rms_db": "—",
+        "energy_label": "Extraído via Modo Rápido Nuvem"
+      },
+      "spoken_text": "",
+      "motion_summary": "Variação visual de 21.8% • Deslocamento aparente: direita → esquerda / cima → baixo",
+      "ocr_text": "",
+      "visual_description": "Quadro horizontal (widescreen) com iluminação equilibrada, alta riqueza de detalhes/bordas nítidas e predominância de tons cinza neutro."
+    },
+    {
+      "index": 4,
+      "start_sec": 90.0,
+      "end_sec": 120.0,
+      "time_range": "01:30 – 02:00",
+      "filename": "scene_04.jpg",
+      "image_url": "/packs/006edd8365/scenes/scene_04.jpg",
+      "visual": {
+        "width": 480,
+        "height": 360,
+        "brightness_pct": 28.6,
+        "sharpness_score": 100,
+        "dominant_colors": [
+          "#9c9787",
+          "#5d5948",
+          "#1a1915"
+        ]
+      },
+      "audio": {
+        "rms_db": "—",
+        "energy_label": "Extraído via Modo Rápido Nuvem"
+      },
+      "spoken_text": "",
+      "motion_summary": "Variação visual de 15.1% • Deslocamento aparente: esquerda → direita",
+      "ocr_text": "",
+      "visual_description": "Quadro horizontal (widescreen) com iluminação equilibrada, alta riqueza de detalhes/bordas nítidas e predominância de tons cinza neutro."
+    }
+  ]
+}
